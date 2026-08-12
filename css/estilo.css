@@ -1496,8 +1496,9 @@ body[data-hide-rsvp-guests="true"] #rsvp-invitados {
 }
 
 .invite-shell {
-  padding-bottom: max(clamp(12rem, 48vw, 16rem), calc(8rem + env(safe-area-inset-bottom, 0px)));
+  padding-bottom: 20px;
 }
+
 
 /* Las secciones lejanas no necesitan pintarse mientras la invitada está en la portada. */
 @supports (content-visibility: auto) {
